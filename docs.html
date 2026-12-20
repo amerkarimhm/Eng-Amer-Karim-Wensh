@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>توثيق · حاسبة تحميل الأحمال على الحبال — Eng Amer Karim</title>
+<meta name="description" content="صفحة التوثيق الكاملة لحاسبة تحميل الأحمال على الحبال: حمل كل حبل، معامل الزاوية، القوة الأفقية، حمل الكسر، وقطر السلك — الرموز والوحدات والمعادلات والمصادر وحدود الاستخدام ومثال محلول — Eng Amer Karim">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Wensh/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--bg:#0b1220;--card:#101b2d;--line:#1e2f47;--ink:#e9f0fb;--mut:#96a7c2;--gold:#ffd08a;--mint:#8ff0b8;--blue:#9fc7ff}
+body{margin:0;background:radial-gradient(1000px 520px at 85% -10%,#132340 0%,var(--bg) 60%);color:var(--ink);
+ font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;line-height:1.85}
+.wrap{max-width:940px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;background:rgba(9,16,29,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
+.hd{display:flex;align-items:center;gap:14px;padding-block:12px;flex-wrap:wrap}
+.brand{font-weight:800}
+.back{margin-inline-start:auto;color:#cfe0ff;text-decoration:none;background:#16233a;border:1px solid var(--line);
+ border-radius:999px;padding:6px 13px;font-size:.88rem}
+.back:hover{border-color:#33507d}
+h1{font-size:1.9rem;line-height:1.4;margin:26px 0 6px}
+.sub{color:var(--mut);margin:0 0 22px}
+h2{font-size:1.22rem;margin:34px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+h3{font-size:1rem;margin:18px 0 4px;color:#cfe0ff}
+p{color:#c8d6ea}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+ul,ol{color:#c8d6ea;padding-inline-start:22px}
+li{margin:5px 0}
+table{width:100%;border-collapse:collapse;font-size:.9rem;margin:10px 0}
+th,td{text-align:start;padding:8px 10px;border-bottom:1px solid #1a2942;vertical-align:top}
+th{background:#0d1930;color:#b9c9e4;font-size:.84rem}
+tr:last-child td{border-bottom:none}
+code{background:#0b1626;border:1px solid #1d2f49;border-radius:6px;padding:1px 6px;font-size:.9em;color:#cfe6ff;direction:ltr;unicode-bidi:isolate}
+.eq{background:#0b1626;border:1px solid #1d2f49;border-inline-start:3px solid var(--blue);border-radius:10px;
+ padding:9px 12px;margin:8px 0;direction:ltr;text-align:left;font-family:"Consolas","Courier New",monospace;
+ font-size:.92rem;color:#d8ecff;overflow-x:auto}
+.eq b{color:var(--gold)}
+.note{background:#0b1a2c;border:1px solid #1e3350;border-inline-start:3px solid var(--mint);border-radius:10px;padding:11px 14px;color:#c8d8ef;font-size:.92rem}
+.warn{background:#241a0d;border-color:#5a3f1c;border-inline-start-color:#ffb86b;color:#ffd9a8}
+.num{direction:ltr;display:inline-block}
+footer{border-top:1px solid var(--line);margin-top:34px;padding:20px 0 34px;color:var(--mut);font-size:.88rem}
+footer a{color:#a9c4ea;text-decoration:none;margin-inline-end:12px}
+footer a:hover{color:#e8f0ff}
+@media(max-width:600px){h1{font-size:1.45rem}.eq{font-size:.84rem}}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="wrap hd">
+    <div class="brand">Eng Amer Karim</div>
+    <a class="back" href="index.html">← رجوع للحاسبة</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <h1>توثيق — حاسبة تحميل الأحمال على الحبال</h1>
+  <p class="sub">كل رقم في الحاسبة مكتوب هنا بمعادلته ورمز كل متغير ووحدته، مع حدود الاستخدام ومثال محلول بالأرقام. الصفحة دي مرجع الحساب نفسه، مش شرح تسويقي.</p>
+
+  <h2>الفكرة في سطرين</h2>
+  <p>لما الحمل بيتعلّق بحبلين أو أكتر مايلين، كل حبل بيشيل أكتر من نصيبه لأن قوته متقسّمة بين رفع لتحت وسحب للداخل. الحاسبة بتحسب الحمل على كل حبل = وزن الحمل × معامل الزاوية ÷ عدد الأذرع الشايلة، وبعدين القوة الأفقية وحمل الكسر المطلوب والقطر الاسترشادي.</p>
+
+  <h2>١. الرموز والوحدات</h2>
+  <div class="card">
+  <table>
+    <thead><tr><th>الرمز</th><th>المعنى</th><th>الوحدة</th></tr></thead>
+    <tbody>
+      <tr><td><code>W</code></td><td>وزن الحمل</td><td>كجم <span class="num">(kg)</span></td></tr>
+      <tr><td><code>n</code></td><td>عدد الأذرع (الحبال)</td><td>عدد</td></tr>
+      <tr><td><code>n<sub>eff</sub></code></td><td>عدد الأذرع الشايلة فعليًا (الـ ٤ بتتحسب ٣)</td><td>عدد</td></tr>
+      <tr><td><code>&#952;</code></td><td>زاوية كل حبل عن الرأسي</td><td>درجة <span class="num">(°)</span></td></tr>
+      <tr><td><code>k<sub>&#952;</sub></code></td><td>معامل الزاوية = ١ ÷ جتا &#952;</td><td>—</td></tr>
+      <tr><td><code>T</code></td><td>الحمل على كل حبل</td><td>كجم <span class="num">(kg)</span></td></tr>
+      <tr><td><code>T<sub>kN</sub></code></td><td>نفس الحمل بالكيلونيوتن</td><td>ك.ن <span class="num">(kN)</span></td></tr>
+      <tr><td><code>H</code></td><td>القوة الأفقية على الحمل</td><td>كجم <span class="num">(kg)</span></td></tr>
+      <tr><td><code>SF</code></td><td>معامل الأمان (٤ سلسلة · ٥ سلك · ٧ نسيجي)</td><td>—</td></tr>
+      <tr><td><code>T<sub>brk</sub></code></td><td>حمل الكسر المطلوب</td><td>كجم <span class="num">(kg)</span></td></tr>
+      <tr><td><code>d</code></td><td>أقل قطر سلك استرشادي</td><td>مم <span class="num">(mm)</span></td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>٢. المعادلات خطوة بخطوة</h2>
+
+  <h3>الخطوة ١ — عدد الأذرع الشايلة</h3>
+  <div class="eq">n_eff = n  (n = 2 أو 3)   ·   n_eff = 3  (n = 4)</div>
+  <p>في الرفع بأربع أذرع الحمل مش بيتوزع بالتساوي (اختلاف طول الحبل ومركز ثقل الحمل)، فالحساب بيفترض ٣ شايلة بس — ده اللي بيحمي.</p>
+
+  <h3>الخطوة ٢ — معامل الزاوية والحمل على الحبل</h3>
+  <div class="eq">k_&#952; = 1 / cos(&#952;)</div>
+  <div class="eq">T = W × k_&#952; / n_eff</div>
+  <div class="eq">T_kN = T × 9.80665 / 1000</div>
+  <p>عند ٠° المعامل ١٫٠٠٠ · ٣٠° → ١٫١٥٥ · ٤٥° → ١٫٤١٤ · ٦٠° → ٢٫٠٠٠. يعني عند ٦٠° كل حبل شايل ضعف اللي بيشيله وهو رأسي.</p>
+
+  <h3>الخطوة ٣ — القوة الأفقية وحمل الكسر</h3>
+  <div class="eq">H = n_eff × T × sin(&#952;)</div>
+  <div class="eq">T_brk = T × SF</div>
+  <p>القوة الأفقية هي اللي بتضغط على الحمل وبتخليه ينزلق لو مش مربوط؛ بتزيد مع الزاوية. وحمل الكسر المطلوب = حمل الحبل × معامل الأمان.</p>
+
+  <h3>الخطوة ٤ — التحقق وقطر السلك</h3>
+  <div class="eq">n_eff × T × cos(&#952;) = W</div>
+  <div class="eq">d = أصغر قطر بحمل آمن ≥ T</div>
+  <p>التحقق لازم يرجّع وزن الحمل زي ما هو. والقطر بيتاخد من جدول استرشادي (سلك ٦×١٩) على أساس إن <b>الحمل الآمن للقطر ≥ الحمل على الحبل</b> — الجدول تقديري ومش بديل عن شهادة المُصنّع.</p>
+
+  <h2>٣. مثال محلول بالأرقام</h2>
+  <div class="card">
+    <p>حمل <span class="num">2000 kg</span> · ذراعين · زاوية <span class="num">30°</span> · معامل أمان <span class="num">5</span>:</p>
+    <ul>
+      <li><span class="num">n_eff = 2</span> · <span class="num">k = 1 / cos30° = 1.155</span></li>
+      <li><span class="num">T = 2000 × 1.155 ÷ 2 = 1154.7 kg</span> · <span class="num">T_kN = 1154.7 × 9.80665 ÷ 1000 = 11.32 kN</span></li>
+      <li><span class="num">H = 2 × 1154.7 × 0.5 = 1154.7 kg</span></li>
+      <li><span class="num">T_brk = 1154.7 × 5 = 5773.5 kg</span></li>
+      <li>التحقق: <span class="num">2 × 1154.7 × 0.866 = 2000 kg</span> = وزن الحمل ✓</li>
+      <li>القطر: أصغر قطر حملُه الآمن ≥ <span class="num">1154.7 kg</span> → <span class="num">10 mm</span> (الحمل الآمن ١٢٠٠ كجم)</li>
+    </ul>
+  </div>
+
+  <h2>٤. المصادر</h2>
+  <div class="card">
+    <ul>
+      <li><b>معامل الزاوية <span class="num">1/cos&#952;</span>:</b> تحليل قوى أساسي (مثلث القوى) — الحبل المايل لازم يشد أكتر عشان يرفع نفس الوزن.</li>
+      <li><b>افتراض ٣ أذرع شايلة من ٤:</b> ممارسة معروفة في الرفع (الحمل مش بيتوزع بالتساوي على ٤ أذرع).</li>
+      <li><b>معاملات الأمان <span class="num">4 / 5 / 7</span>:</b> قيم شائعة في الرفع (سلسلة · سلك · نسيجي)، وأي نظام رفع معتمد ليه معاملاته الرسمية.</li>
+      <li><b>جدول أقطار السلك:</b> أرقام <b>تقديرية</b> لحمل آمن لسلك ٦×١٩ عادي — مش منقولة من كتالوج مُصنّع، والقطر الحقيقي بيتحدد بشهادة المُصنّع وحساب وصلة النهاية والخطاف.</li>
+      <li><b>التحويل <span class="num">9.80665</span>:</b> عجلة الجاذبية القياسية (م/ث²) للتحويل من كجم لكيلونيوتن.</li>
+    </ul>
+    <div class="note warn">بصراحة: جدول الأقطار ومعاملات الأمان أرقام <b>تقديرية شائعة</b> مش منقولة برقم جدول من كود أو كتالوج. الصفحة دي <b>مش خطة رفع</b>: مفيش حساب وصلة النهاية ولا الخطاف ولا البكرة ولا ديناميكية الحركة ولا توزيع الحمل الحقيقي، والمسؤولية على مُشرف رفع مرخّص.</div>
+  </div>
+
+  <h2>٥. حدود الاستخدام — إمتي النتيجة مش دقيقة</h2>
+  <div class="card">
+    <ul>
+      <li><b>رفع ساكن.</b> الحركة والتسارع بيزوّدوا الحمل الفعلي (معامل ديناميكي) — مش داخل الحساب.</li>
+      <li><b>حمل متماثل.</b> لو مركز الثقل مش في النص، ذراع واحدة بتشيل أكتر بكتير من التانية.</li>
+      <li><b>زوايا متساوية.</b> لو كل حبل بزاوية مختلفة، لازم كل حبل يتحسب لوحده.</li>
+      <li><b>مفيش حساب للبكرات ولا الوصلات ولا الخطاف</b> — دي نقاط الضعف الحقيقية في أنظمة الرفع.</li>
+      <li><b>مش بديل عن خطة رفع معتمدة ولا مُشرف مرخّص.</b></li>
+    </ul>
+  </div>
+
+  <h2>٦. حدود الإدخال</h2>
+  <div class="card">
+    <table>
+      <thead><tr><th>المدخل</th><th>المدى</th><th>لو خرجت عن المدى</th></tr></thead>
+      <tbody>
+        <tr><td>وزن الحمل</td><td><span class="num">50 – 20000 kg</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>عدد الأذرع</td><td><span class="num">2 · 3 · 4</span></td><td>اختيار من القائمة بس</td></tr>
+        <tr><td>زاوية الحبل</td><td><span class="num">0 – 60°</span></td><td>بيتقص على أقرب حد</td></tr>
+        <tr><td>معامل الأمان</td><td><span class="num">4 · 5 · 7</span></td><td>اختيار من القائمة بس</td></tr>
+        <tr><td>خانة فاضية أو نص</td><td>—</td><td>بترجع للحد الأدنى بدل NaN</td></tr>
+      </tbody>
+    </table>
+    <p>مفيش حالة بتطلّع NaN أو بتعلّق الحساب. وفوق <span class="num">45°</span> الحاسبة بتحذّر إن الزاوية كبيرة، وفوق <span class="num">60°</span> الحساب نفسه بيتقص لأن الرفع بيبقى خطر.</p>
+  </div>
+
+  <div class="foot">Eng Amer Karim — حاسبة تحميل الأحمال على الحبال · <a href="index.html">الحاسبة</a></div>
+</div>
+</body>
+</html>

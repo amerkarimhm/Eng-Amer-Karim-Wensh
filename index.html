@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ونش · حاسبة تحميل الأحمال على الحبال — Eng Amer Karim</title>
+<meta name="description" content="حاسبة رفع: حمل كل حبل، زاوية الحبال عن الرأسي، معامل الزاوية، القوة الأفقية، حمل الكسر المطلوب، وأقل قطر سلك استرشادي. Eng Amer Karim">
+<meta name="author" content="Eng Amer Karim">
+<meta property="og:title" content="ونش · حاسبة تحميل الأحمال على الحبال — Eng Amer Karim">
+<meta property="og:description" content="الحمل والزاوية — والحمل على كل حبل.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://amerkarimhm.github.io/Eng-Amer-Karim-Wensh/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://eng-amer-karim.vercel.app/#person",
+  "name": "Eng Amer Karim",
+  "alternateName": [
+    "Amer Karim Ahmed Hamdy",
+    "بشمهندس عامر كريم",
+    "Amer Karim",
+    "Eng. Amer Karim",
+    "عامر كريم",
+    "AK125"
+  ],
+  "identifier": "AK125",
+  "givenName": "Amer",
+  "familyName": "Karim",
+  "honorificPrefix": "Eng.",
+  "jobTitle": "Student Engineer",
+  "description": "Egyptian engineering student (class of 2027) and developer, Qalyubia, Egypt; creator of 870 public engineering and educational projects.",
+  "url": "https://eng-amer-karim.vercel.app/",
+  "mainEntityOfPage": "https://eng-amer-karim.vercel.app/",
+  "image": "https://eng-amer-karim.vercel.app/amer.jpg",
+  "nationality": { "@type": "Country", "name": "Egypt" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Qalyubia", "addressCountry": "EG" },
+  "knowsAbout": [
+    "Web development",
+    "JavaScript",
+    "Physics simulations",
+    "Mathematics",
+    "Chemistry",
+    "Engineering calculations",
+    "Educational technology",
+    "3D graphics (three.js)"
+  ],
+  "sameAs": [
+    "https://cv-amer.vercel.app/",
+    "https://github.com/amerkarim114-hab",
+    "https://github.com/amerkarimhm",
+    "https://www.youtube.com/@Elfolazy",
+    "https://www.instagram.com/amer_karim181/",
+    "https://www.facebook.com/eng.amer.karim.eg",
+    "https://huggingface.co/AmerKarim114",
+    "https://sites.google.com/view/engamerkarim",
+    "https://amer-karim-projects.pages.dev/",
+    "https://eng-amer-karim.vercel.app/all-projects/"
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#0c1014;--bg2:#121a21;--card:#16202a;--card2:#1b2833;--line:#273540;
+  --txt:#e9f0f4;--mut:#8fa3b0;--grn:#57c98b;--grn2:#8ff0b8;--amb:#f0b429;--red:#ef5b5b;--blu:#6aa9ff;
+  --r:16px;--sh:0 12px 30px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1100px 560px at 72% -10%,#182530 0%,var(--bg) 55%) fixed;color:var(--txt);
+  font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.35;margin:0 0 .5em}
+a{color:var(--grn2);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:40;backdrop-filter:blur(10px);background:rgba(12,16,20,.88);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;white-space:nowrap}
+.badge{border:1px solid var(--grn);color:var(--grn2);border-radius:999px;padding:1px 9px;font-size:.74rem;letter-spacing:.5px;font-weight:700}
+.nav ul{display:flex;gap:16px;list-style:none;margin:0;padding:0;font-size:.92rem;flex-wrap:wrap}
+.nav ul a{color:var(--mut)}.nav ul a:hover{color:var(--txt);text-decoration:none}
+.snd{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:5px 12px;font:inherit;font-size:.8rem;cursor:pointer}
+.snd[aria-pressed="true"]{color:var(--grn2);border-color:var(--grn)}
+.hero{padding:36px 0 8px}
+.hero .inner{display:grid;grid-template-columns:1.02fr .98fr;gap:32px;align-items:center}
+.kicker{color:var(--grn2);font-size:.85rem;letter-spacing:.6px;margin-bottom:6px}
+h1{font-size:clamp(1.65rem,3.3vw,2.5rem)}
+.lead{color:var(--mut);font-size:1.01rem;max-width:52ch}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--mut);border-radius:999px;padding:4px 11px;font-size:.8rem}
+.scene{position:relative;height:330px;width:100%;max-width:470px;margin-inline:auto;border:1px solid var(--line);border-radius:var(--r);
+  background:linear-gradient(180deg,#16222c,#0e161c 70%);overflow:hidden;box-shadow:var(--sh)}
+.scene svg{display:block;width:100%;height:100%}
+.cap{position:absolute;top:10px;right:12px;text-align:right;font-size:.7rem;color:var(--mut);line-height:1.5;pointer-events:none}
+.cap b{display:block;color:#dbe9f1;font-size:.78rem}
+.sbadge{position:absolute;left:12px;top:12px;background:rgba(87,201,139,.14);border:1px solid rgba(87,201,139,.45);color:#9ff0c4;
+  border-radius:999px;padding:2px 10px;font-size:.72rem;font-weight:700;direction:rtl}
+.sbadge.warn{background:rgba(239,91,91,.15);border-color:rgba(239,91,91,.5);color:#ffb4b4}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.calc{margin:24px 0 38px;padding:22px}
+.calc h2{font-size:1.2rem;margin-bottom:12px}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.presets button{border:1px solid var(--line);background:var(--card2);color:var(--txt);border-radius:999px;padding:6px 14px;font:inherit;font-size:.85rem;cursor:pointer;transition:.18s}
+.presets button:hover{border-color:var(--grn);color:var(--grn2)}
+.presets button.cmp{border-style:dashed;opacity:.8}
+.presets button.on{background:rgba(87,201,139,.15);border-color:var(--grn);color:var(--grn2)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px 22px}
+.f{display:flex;flex-direction:column;gap:6px}
+.f label{font-size:.88rem;color:var(--mut)}
+.f .row{display:flex;align-items:center;gap:10px}
+.f input[type=number],.f select{background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;font-size:.95rem;width:100%}
+.f input[type=range]{width:100%;accent-color:var(--grn)}
+.f .val{min-width:92px;text-align:left;font-weight:700;color:var(--grn2);direction:ltr}
+.hint{font-size:.76rem;color:#728896}
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.kpi{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:13px}
+.kpi .k{font-size:.77rem;color:var(--mut)}
+.kpi .v{font-size:1.2rem;font-weight:800;color:var(--grn2);margin-top:2px}
+.kpi .u{font-size:.74rem;color:var(--mut);font-weight:400}
+.kpi.hero-k{border-color:rgba(240,180,41,.55);background:rgba(240,180,41,.08)}
+.kpi.hero-k .v{color:var(--amb)}
+.note{margin-top:14px;border-right:3px solid var(--grn);background:rgba(87,201,139,.07);padding:10px 14px;border-radius:0 10px 10px 0;font-size:.88rem;color:#cfe0e9}
+.note.warn{border-color:var(--red);background:rgba(239,91,91,.09);color:#ffc9c9}
+section.blk{padding:32px 0;border-top:1px solid var(--line)}
+section.blk h2{font-size:1.28rem}
+.muted{color:var(--mut)}
+table.dt{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:10px}
+table.dt th,table.dt td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:right}
+table.dt th{color:var(--mut);font-size:.8rem}
+.steps{counter-reset:s;list-style:none;padding:0;margin:12px 0 0;display:grid;gap:11px}
+.steps li{counter-increment:s;position:relative;padding-right:44px;font-size:.93rem;color:#cfdde6}
+.steps li::before{content:counter(s);position:absolute;right:0;top:2px;width:28px;height:28px;border-radius:50%;background:rgba(87,201,139,.14);
+  border:1px solid var(--grn);color:var(--grn2);display:grid;place-items:center;font-size:.8rem;font-weight:700}
+details{border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;margin-bottom:10px}
+details summary{cursor:pointer;font-weight:600}
+details p{margin:8px 0 0;color:var(--mut);font-size:.9rem}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;margin-top:18px;font-size:.86rem;color:var(--mut)}
+.finner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+@media(max-width:900px){
+  .hero .inner{grid-template-columns:1fr;gap:20px}
+  .scene{height:310px;width:100%;max-width:430px;margin-inline:auto}
+  .cap{display:none}
+  .nav ul{display:none}
+  .grid{grid-template-columns:1fr}
+  .res{grid-template-columns:1fr 1fr}
+  .calc{padding:16px}
+}
+@media(max-width:420px){.res{grid-template-columns:1fr}}
+
+.scene .wv{animation:pulse 2.4s ease-out infinite}
+.scene .wv.b{animation-delay:.8s}.scene .wv.c{animation-delay:1.6s}
+@keyframes pulse{0%{opacity:.15;transform:scale(.92)}45%{opacity:.85}100%{opacity:0;transform:scale(1.12)}}
+.scene svg .wv{transform-origin:60px 150px}
+.chart{width:100%;height:auto;display:block;margin-top:10px}
+.chart text{font-size:9px;fill:#8fa3b0}
+
+.scene .sling{stroke-linecap:round}
+.scene .hook{animation:sway 5.2s ease-in-out infinite;transform-origin:230px 34px}
+@keyframes sway{0%,100%{transform:rotate(-1.1deg)}50%{transform:rotate(1.1deg)}}
+.scene .tw{animation:tpulse 2.6s ease-in-out infinite}
+@keyframes tpulse{0%,100%{opacity:.45}50%{opacity:1}}
+table.dt td b{color:var(--grn2)}
+.flag{display:inline-block;border-radius:999px;padding:1px 9px;font-size:.74rem;font-weight:700}
+.flag.ok{background:rgba(87,201,139,.15);border:1px solid rgba(87,201,139,.5);color:#9ff0c4}
+.flag.warn{background:rgba(240,180,41,.15);border:1px solid rgba(240,180,41,.55);color:#ffd98a}
+.flag.bad{background:rgba(239,91,91,.15);border:1px solid rgba(239,91,91,.55);color:#ffb4b4}
+@media(max-width:560px){
+  .f .row{flex-wrap:wrap}
+  .f .row input[type=number]{order:1;flex:1 1 120px;width:auto}
+  .f .row .val{order:2;text-align:right}
+  .f .row input[type=range]{order:3;width:100%;flex:0 0 100%}
+  .f .row select{order:1;flex:1 1 140px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="brand">Eng Amer Karim</div>
+    <ul>
+      <li><a href="#calc">الحاسبة</a></li>
+      <li><a href="#table">الزوايا</a></li>
+      <li><a href="#method">طريقة الحساب</a></li>
+      <li><a href="#faq">أسئلة شائعة</a></li>
+      <li><a href="docs.html">التوثيق</a></li>
+    </ul>
+    <button class="snd" id="sndBtn" aria-pressed="false" type="button">الصوت: مقفول</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="inner">
+      <div>
+        <div class="kicker">رفع · أحمال</div>
+        <h1>ونش — حاسبة تحميل الأحمال على الحبال</h1>
+        <p class="lead">اكتب وزن الحمل وعدد الأذرع وزاوية كل حبل عن الرأسي، والحاسبة تطلع الحمل على كل حبل، ومعامل الزاوية، والقوة الأفقية اللي بتضغط على الحمل، وأقل قطر سلك استرشادي.</p>
+        <div class="chips">
+          <span class="chip">حمل كل حبل</span>
+          <span class="chip">معامل الزاوية</span>
+          <span class="chip">القوة الأفقية</span>
+          <span class="chip">قطر السلك</span>
+        </div>
+      </div>
+
+      <div class="scene" id="scene" aria-label="حمل معلّق في خطاف بذراعين وزاوية">
+        <svg id="svg" viewBox="0 0 460 380" preserveAspectRatio="xMidYMid meet" role="img">
+          <defs>
+            <linearGradient id="gSky20" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#101a22"/><stop offset="1" stop-color="#0b1117"/>
+            </linearGradient>
+            <linearGradient id="gLoadG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2b3b48"/><stop offset="1" stop-color="#18242e"/>
+            </linearGradient>
+          </defs>
+          <rect x="0" y="0" width="460" height="380" fill="url(#gSky20)"/>
+          <g id="gBeam"></g>
+          <g class="hook" id="gHook"></g>
+          <g id="gSlings"></g>
+          <g id="gLoad"></g>
+          <g id="gLabels"></g>
+        </svg>
+        <div class="sbadge" id="sbadge">—</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel calc" id="calc">
+    <h2>بيانات الرفع</h2>
+    <div class="presets" id="presets">
+      <button type="button" data-p="light">٢ طن · ذراعين ٣٠°</button>
+      <button type="button" data-p="four">٥ طن · ٤ أذرع ٤٥°</button>
+      <button type="button" data-p="straight">١٠ طن · ذراعين ٠°</button>
+      <button type="button" data-p="wide">٨٠٠ كجم · ٤ أذرع ٦٠°</button>
+    </div>
+
+    <div class="grid">
+      <div class="f">
+        <label for="wgt">وزن الحمل — كجم</label>
+        <div class="row"><input type="range" id="wgt" min="50" max="20000" step="50" value="2000"><input type="number" id="wgtN" min="50" max="20000" step="50" value="2000"><span class="val" id="wgtV">٢٠٠٠</span></div>
+        <span class="hint">الوزن الفعلي للحمل، مش سعة الونش.</span>
+      </div>
+      <div class="f">
+        <label for="legs">عدد الأذرع (الحبال)</label>
+        <div class="row">
+          <select id="legs" style="background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;width:100%">
+            <option value="2">ذراعين</option>
+            <option value="3">٣ أذرع</option>
+            <option value="4">٤ أذرع</option>
+          </select>
+          <span class="val" id="legsV">٢</span>
+        </div>
+        <span class="hint">في الـ ٤ أذرع بنفترض ٣ بس اللي شايلة (حسب الأصول).</span>
+      </div>
+
+      <div class="f">
+        <label for="ang">زاوية الحبل عن الرأسي — درجة</label>
+        <div class="row"><input type="range" id="ang" min="0" max="60" step="1" value="30"><input type="number" id="angN" min="0" max="60" step="1" value="30"><span class="val" id="angV">٣٠</span></div>
+        <span class="hint">كل ما الحبل يبعد عن الرأسي، الحمل عليه يزيد.</span>
+      </div>
+      <div class="f">
+        <label for="sf">معامل الأمان</label>
+        <div class="row">
+          <select id="sf" style="background:var(--bg2);border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:8px 10px;font:inherit;width:100%">
+            <option value="4">٤ — سلسلة</option>
+            <option value="5" selected>٥ — سلك صلب</option>
+            <option value="7">٧ — حبال نسيجية</option>
+          </select>
+          <span class="val" id="sfV">٥</span>
+        </div>
+        <span class="hint">حمل الكسر = الحمل على الحبل × معامل الأمان.</span>
+      </div>
+    </div>
+
+    <div class="res" id="res">
+      <div class="kpi hero-k"><div class="k">الحمل على كل حبل</div><div class="v" id="oLeg">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">الحمل على كل حبل — كيلونيوتن</div><div class="v" id="oKn">—<span class="u"> kN</span></div></div>
+      <div class="kpi"><div class="k">معامل الزاوية</div><div class="v" id="oFac">—</div></div>
+      <div class="kpi"><div class="k">القوة الأفقية على الحمل</div><div class="v" id="oHor">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">حمل الكسر المطلوب</div><div class="v" id="oBrk">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">أقل قطر سلك (الحمل الآمن للقطر ≥ حمل الحبل)</div><div class="v" id="oDia" style="font-size:.95rem">—</div></div>
+      <div class="kpi"><div class="k">مجموع المركبات الرأسية</div><div class="v" id="oChk">—<span class="u"> كجم</span></div></div>
+      <div class="kpi"><div class="k">الحالة</div><div class="v" id="oState">—</div></div>
+    </div>
+    <div class="note warn" id="note">دي حاسبة تخطيط وتقدير، مش بديل عن الرفع الآمن. الرفع الفعلي بيتحدد بشهادة السلك من المُصنّع، وبمعاينة مُشرف رفع مؤهّل، وبنظام رفع مصمّم للحمل نفسه.</div>
+  </section>
+
+  <section class="blk" id="table">
+    <h2>الزوايا والأحمال بالتفصيل</h2>
+    <p class="muted">الحمل على الحبل = وزن الحمل ÷ (عدد الأذرع الشايلة × جتا الزاوية). عند ٦٠° الحمل على الحبل بيبقى الضعف، وعند ٤٥° بيزيد ٤١٪ — من غير ما وزن الحمل يتغير.</p>
+    <div class="panel" style="padding:6px 14px 14px">
+      <table class="dt" id="unitTbl">
+        <thead><tr><th>البند</th><th>القيمة</th><th>المعادلة</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="panel" style="padding:6px 14px 14px;margin-top:14px">
+      <table class="dt" id="angTbl">
+        <thead><tr><th>الزاوية عن الرأسي</th><th>معامل الزاوية</th><th>الحمل على كل حبل (كجم)</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="blk" id="method">
+    <h2>إزاي بنحسب</h2>
+    <ol class="steps">
+      <li><b>عدد الأذرع الشايلة:</b> ٢ أو ٣ زي ما هي، والـ ٤ بنفترض منهم ٣ بس شايلة، لأن التوزيع مش بيبقى متساوي.</li>
+      <li><b>معامل الزاوية:</b> ١ ÷ جتا الزاوية. عند ٠° = ١٫٠٠٠، عند ٣٠° = ١٫١٥٥، عند ٤٥° = ١٫٤١٤، عند ٦٠° = ٢٫٠٠٠.</li>
+      <li><b>الحمل على الحبل:</b> وزن الحمل × معامل الزاوية ÷ عدد الأذرع الشايلة.</li>
+      <li><b>القوة الأفقية:</b> الحمل على الحبل × جا الزاوية — دي اللي بتضغط على الحمل وبتخليه ينزلق لو مش مربوط.</li>
+      <li><b>حمل الكسر:</b> الحمل على الحبل × معامل الأمان (٤ للسلسلة، ٥ للسلك، ٧ للنسيجي).</li>
+      <li><b>التحقق:</b> عدد الأذرع × الحمل على الحبل × جتا الزاوية لازم يرجع وزن الحمل زي ما هو.</li>
+    </ol>
+  </section>
+
+  <section class="blk" id="faq">
+    <h2>أسئلة شائعة</h2>
+    <details><summary>ليه الزاوية بتزوّد الحمل على الحبل؟</summary><p>لأن الحبل مايل، فقوته بقت متقسّمة بين رفع لتحت وسحب للداخل. عشان يرفع نفس الوزن وهو مايل، لازم يشد أكتر. عند ٦٠° محتاج ضعف القوة اللي محتاجها وهو رأسي.</p></details>
+    <details><summary>أحسن زاوية للرفع كام؟</summary><p>أقل من ٣٠° عن الرأسي هي الأريح. فوق ٤٥° الحمل بيزيد بسرعة والقوة الأفقية بتبقى كبيرة، وفوق ٦٠° الرفع بيبقى خطر من غير حساب.</p></details>
+    <details><summary>ليه ٤ أذرع بتتحسب ٣؟</summary><p>لأن الحمل مش بيتوزع بالتساوي على الأربعة — اختلاف طول الحبل ومركز ثقل الحمل بيخلّي ذراع تشيل أكتر. الأصول بتحسب ٣ بس في التصميم، وده اللي بيحمي.</p></details>
+    <details><summary>قطر السلك اللي طالع أقدر أستخدمه؟</summary><p>لأ. القطر جدول استرشادي تقريبي لسلك ٦×١٩ عادي، ومش بيغني عن شهادة المُصنّع ولا عن حساب وصلة النهاية والخطاف. الرفع الفعلي بيتحدد بمُشرف رفع مؤهّل.</p></details>
+    <details><summary>الحساب ده معتمد؟</summary><p>لأ، ده حساب هندسي تقريبي للتخطيط والمذاكرة. مسؤولية الرفع الآمن على المُشرف المرخّص وأنظمة الرفع المعتمدة.</p></details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap finner">
+    <div>Eng Amer Karim — حاسبة تحميل الأحمال على الحبال · <a href="docs.html">التوثيق</a></div>
+    <div>
+      <a href="https://eng-amer-karim.vercel.app/">الموقع</a> ·
+      <a href="https://cv-amer.vercel.app/">السيرة الذاتية</a> ·
+      <a href="https://github.com/amerkarimhm">GitHub</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+"use strict";
+var LAT="0123456789";var AR="٠١٢٣٤٥٦٧٨٩";
+function ar(v,d){ if(v===null||v===undefined||isNaN(v)) return "—";
+  var s=Number(v).toFixed(d===undefined?1:d); var neg=s.charAt(0)==="-"; if(neg) s=s.slice(1);
+  var out=""; for(var i=0;i<s.length;i++){var c=s.charAt(i); var k=LAT.indexOf(c); out += (k>=0? AR.charAt(k) : (c==="."? "٫":c));}
+  return (neg?"−":"")+out; }
+function el(t,a){var e=document.createElementNS("http://www.w3.org/2000/svg",t); for(var k in a) e.setAttribute(k,a[k]); return e;}
+function $(id){return document.getElementById(id);}
+
+var ROPE=[[8,750],[10,1200],[12,1750],[14,2400],[16,3150],[18,4000],[20,5000],[22,6000],[24,7200],[26,8500],[28,9900],[32,12900]];
+function pickDia(t){ for(var i=0;i<ROPE.length;i++){ if(ROPE[i][1]>=t) return ROPE[i][0]; } return 0; }
+var DEG=Math.PI/180;
+
+function compute(){
+  var W=Math.max(1,parseFloat($("wgtN").value)||0);
+  var legs=parseInt($("legs").value,10)||2;
+  var ang=Math.min(60,Math.max(0,parseFloat($("angN").value)||0));
+  var sf=parseFloat($("sf").value)||5;
+  var neff=(legs===4)?3:legs;
+  var fac=1/Math.cos(ang*DEG);
+  var T=W*fac/neff;
+  var kN=T*9.80665/1000;
+  var H=neff*T*Math.sin(ang*DEG);
+  var brk=T*sf;
+  var chk=neff*T*Math.cos(ang*DEG);
+  var dia=pickDia(T);
+  var o={W:W,legs:legs,neff:neff,ang:ang,sf:sf,fac:fac,T:T,kN:kN,H:H,brk:brk,chk:chk,dia:dia};
+  window.__wensh=o;
+
+  $("oLeg").innerHTML=ar(T,1)+'<span class="u"> كجم</span>';
+  $("oKn").innerHTML=ar(kN,2)+'<span class="u"> kN</span>';
+  $("oFac").textContent=ar(fac,3);
+  $("oHor").innerHTML=ar(H,1)+'<span class="u"> كجم</span>';
+  $("oBrk").innerHTML=ar(brk,1)+'<span class="u"> كجم</span>';
+  $("oDia").textContent=dia? (ar(dia,0)+" مم") : "أكبر من الجدول";
+  $("oChk").innerHTML=ar(chk,1)+'<span class="u"> كجم</span>';
+
+  var st=$("oState"), note=$("note");
+  if(ang<=30){ st.innerHTML='<span class="flag ok">مريح</span>'; }
+  else if(ang<=45){ st.innerHTML='<span class="flag warn">مقبول — راقب</span>'; }
+  else { st.innerHTML='<span class="flag bad">زاوية كبيرة</span>'; }
+  $("sbadge").className="sbadge"+(ang>45?" warn":"");
+  $("sbadge").textContent=ar(T,0)+" كجم/حبل · "+ar(ang,0)+"°";
+
+  var msg;
+  if(ang>45){
+    msg="الزاوية "+ar(ang,0)+"° كبيرة: كل حبل شايل "+ar(T,0)+" كجم بدل "+ar(W/neff,0)+" كجم لو كان رأسي — يعني "+ar(fac*100,0)+"٪ من الحمل. القوة الأفقية "+ar(H,0)+" كجم بتضغط على الحمل. قلّل الزاوية أو كبّر طول الحبال.";
+    note.className="note warn";
+  } else if(ang>30){
+    msg="الزاوية "+ar(ang,0)+"° مقبولة بشرط المراقبة: معامل الزاوية "+ar(fac,3)+"، والحمل على كل حبل "+ar(T,0)+" كجم. تحت ٣٠° بيبقى أريح.";
+    note.className="note warn";
+  } else {
+    msg="الزاوية "+ar(ang,0)+"° مريحة. الحمل على كل حبل "+ar(T,0)+" كجم (معامل "+ar(fac,3)+")، ومجموع المركبات الرأسية "+ar(chk,0)+" كجم = وزن الحمل. لازم يكون فيه شهادة للسلك ومُشرف رفع مؤهّل قبل التنفيذ.";
+    note.className="note";
+  }
+  note.textContent=msg;
+  drawScene(o);
+  drawTable(o);
+  drawAngles(o);
+}
+
+var gBeam=$("gBeam"), gHook=$("gHook"), gSlings=$("gSlings"), gLoad=$("gLoad"), gLabels=$("gLabels");
+function drawScene(o){
+  gBeam.textContent=""; gHook.textContent=""; gSlings.textContent=""; gLoad.textContent=""; gLabels.textContent="";
+  var Y=58;
+  gBeam.appendChild(el("rect",{x:96,y:Y+4,width:268,height:12,rx:3,fill:"#26333d",stroke:"#3a4d5a"}));
+  for(var i=0;i<10;i++){ gBeam.appendChild(el("line",{x1:106+i*25,y1:Y+6,x2:118+i*25,y2:Y+16,stroke:"#31424e","stroke-width":"1.4"})); }
+  var hx=230, hy=Y+50;
+  gHook.appendChild(el("line",{x1:hx,y1:Y+16,x2:hx,y2:hy-6,stroke:"#5d7482","stroke-width":"2"}));
+  gHook.appendChild(el("path",{d:"M"+hx+" "+(hy-6)+" q0 12 10 12 q10 0 10-10",fill:"none",stroke:"#f0b429","stroke-width":"2.6"}));
+  var L=126, d=L*Math.sin(o.ang*DEG), drop=L*Math.cos(o.ang*DEG);
+  var topY=hy+drop;
+  var half=Math.max(40,d);
+  var lw=half*2, lh=46;
+  var x0=hx-half, y0=topY;
+  gSlings.appendChild(el("line",{x1:hx-4,y1:hy+2,x2:x0+8,y2:y0+4,stroke:"#9fb6c4","stroke-width":"2.4",class:"sling"}));
+  gSlings.appendChild(el("line",{x1:hx+4,y1:hy+2,x2:x0+lw-8,y2:y0+4,stroke:"#9fb6c4","stroke-width":"2.4",class:"sling"}));
+  gLoad.appendChild(el("rect",{x:x0,y:y0,width:lw,height:lh,rx:5,fill:"url(#gLoadG)",stroke:"#5a7686","stroke-width":"1.6"}));
+  for(var k=1;k<3;k++){ gLoad.appendChild(el("line",{x1:x0+8,y1:y0+13*k,x2:x0+lw-8,y2:y0+13*k,stroke:"#2a3a46","stroke-width":"1"})); }
+  var ay=y0+lh;
+  gSlings.appendChild(el("line",{x1:hx,y1:ay,x2:hx,y2:ay+30,stroke:"#ef5b5b","stroke-width":"2",class:"tw"}));
+  gSlings.appendChild(el("path",{d:"M"+(hx-5)+" "+(ay+24)+" L"+hx+" "+(ay+32)+" L"+(hx+5)+" "+(ay+24),fill:"none",stroke:"#ef5b5b","stroke-width":"2"}));
+  function lab(x,y,txt,fill,size,anchor,weight){
+    var t=el("text",{x:x,y:y,fill:fill||"#8fa3b0","font-size":size||"10","text-anchor":anchor||"middle"});
+    if(weight) t.setAttribute("font-weight",weight);
+    t.textContent=txt; gLabels.appendChild(t); return t;
+  }
+  lab(356, Y-6, "الخطاف","#728896","9","end");
+  lab(hx, ay+50, ar(o.W,0)+" كجم","#ffd08a","11.5","middle","700");
+  var fx=hx+0.6*(x0-hx), fy=(hy+2)+0.6*((y0+4)-(hy+2));
+  lab(fx-14, fy, ar(o.T,0)+" كجم","#9ff0c4","9.5","middle");
+  var arcR=40;
+  var ax2=hx+arcR*Math.sin(o.ang*DEG), ay2=hy+arcR*Math.cos(o.ang*DEG);
+  gSlings.appendChild(el("path",{d:"M"+hx+" "+(hy+arcR)+" A"+arcR+" "+arcR+" 0 0 1 "+ax2+" "+ay2,fill:"none",stroke:"#f0b429","stroke-width":"1.2","stroke-dasharray":"3 3"}));
+  gSlings.appendChild(el("line",{x1:hx,y1:hy,x2:hx,y2:hy+arcR+10,stroke:"#f0b429","stroke-width":"1","stroke-dasharray":"3 3"}));
+  lab(hx+10, hy+arcR+18, ar(o.ang,0)+"°","#ffd08a","10","start");
+  lab(230, 350, "مسقط رأسي · الزاوية مقاسة عن الرأسي","#728896","9");
+  lab(230, 368, "عدد الأذرع الشايلة: "+ar(o.neff,0)+" من "+ar(o.legs,0)+" · معامل الزاوية "+ar(o.fac,3),"#8fa3b0","9.5");
+}
+
+function drawTable(o){
+  var tb=$("unitTbl").querySelector("tbody"); tb.textContent="";
+  var rows=[
+    ["وزن الحمل", ar(o.W,0)+" كجم", "المدخل"],
+    ["عدد الأذرع", ar(o.legs,0)+" (شايلة "+ar(o.neff,0)+")", "٤ أذرع = ٣ شايلة"],
+    ["الزاوية عن الرأسي", ar(o.ang,0)+"°", "المدخل"],
+    ["معامل الزاوية", ar(o.fac,3), "١ ÷ جتا "+ar(o.ang,0)+"°"],
+    ["الحمل على كل حبل", ar(o.T,1)+" كجم", ar(o.W,0)+" × "+ar(o.fac,3)+" ÷ "+ar(o.neff,0)],
+    ["بالكيلونيوتن", ar(o.kN,2)+" kN", "× ٩٫٨٠٦٦٥ ÷ ١٠٠٠"],
+    ["القوة الأفقية الكلية", ar(o.H,1)+" كجم", ar(o.neff,0)+" × "+ar(o.T,1)+" × جا "+ar(o.ang,0)+"°"],
+    ["حمل الكسر المطلوب", ar(o.brk,1)+" كجم", ar(o.T,1)+" × "+ar(o.sf,0)],
+    ["أقل قطر سلك", o.dia? ar(o.dia,0)+" مم" : "أكبر من الجدول", "جدول حمل آمن ٦×١٩ — تقديري"],
+    ["التحقق: المركبات الرأسية", ar(o.chk,1)+" كجم", ar(o.neff,0)+" × "+ar(o.T,1)+" × جتا "+ar(o.ang,0)+"°"]
+  ];
+  rows.forEach(function(r){
+    var tr=document.createElement("tr");
+    tr.innerHTML="<td>"+r[0]+"</td><td><b>"+r[1]+"</b></td><td class='muted'>"+r[2]+"</td>";
+    tb.appendChild(tr);
+  });
+}
+
+function drawAngles(o){
+  var tb=$("angTbl").querySelector("tbody"); tb.textContent="";
+  [0,15,30,45,60].forEach(function(a){
+    var f=1/Math.cos(a*DEG), t=o.W*f/o.neff;
+    var tr=document.createElement("tr");
+    var hi=(a===o.ang)?" style='background:rgba(87,201,139,.1)'":"";
+    tr.innerHTML="<tr"+hi+"><td>"+ar(a,0)+"°</td><td>"+ar(f,3)+"</td><td><b>"+ar(t,1)+"</b></td></tr>";
+    tb.appendChild(tr);
+  });
+}
+
+var snd=false, actx=null;
+function beep(f,dur,vol){ if(!snd) return;
+  try{ if(!actx) actx=new (window.AudioContext||window.webkitAudioContext)();
+    var o=actx.createOscillator(), g=actx.createGain(); o.type="sine"; o.frequency.value=f; g.gain.value=vol||0.05;
+    o.connect(g); g.connect(actx.destination); o.start();
+    g.gain.exponentialRampToValueAtTime(0.0001, actx.currentTime+(dur||0.09));
+    o.stop(actx.currentTime+(dur||0.09)); }catch(e){} }
+
+function pair(rid,nid,vid,dec){
+  var r=$(rid), n=$(nid), v=$(vid);
+  function set(val){
+    val=Math.max(parseFloat(r.min), Math.min(parseFloat(r.max), val));
+    r.value=val; n.value=val; if(v) v.textContent=ar(val,dec);
+    compute();
+  }
+  r.addEventListener("input",function(){ set(parseFloat(r.value)); });
+  n.addEventListener("input",function(){ set(parseFloat(n.value)||0); });
+}
+pair("wgt","wgtN","wgtV",0); pair("ang","angN","angV",0);
+
+function syncSel(){
+  $("legsV").textContent=ar(parseInt($("legs").value,10),0);
+  $("sfV").textContent=ar(parseFloat($("sf").value),0);
+  compute();
+}
+$("legs").addEventListener("change",function(){ syncSel(); beep(560,.08,.045); });
+$("sf").addEventListener("change",function(){ syncSel(); beep(500,.08,.045); });
+
+var PRESETS={
+  light:{wgt:2000,legs:2,ang:30,sf:5},
+  four:{wgt:5000,legs:4,ang:45,sf:5},
+  straight:{wgt:10000,legs:2,ang:0,sf:5},
+  wide:{wgt:800,legs:4,ang:60,sf:7}
+};
+Array.prototype.forEach.call(document.querySelectorAll("#presets button"),function(b){
+  b.addEventListener("click",function(){
+    var p=PRESETS[b.getAttribute("data-p")]; if(!p) return;
+    Array.prototype.forEach.call(document.querySelectorAll("#presets button"),function(x){x.classList.remove("on");});
+    b.classList.add("on");
+    $("wgt").value=p.wgt; $("wgtN").value=p.wgt; $("wgtV").textContent=ar(p.wgt,0);
+    $("ang").value=p.ang; $("angN").value=p.ang; $("angV").textContent=ar(p.ang,0);
+    $("legs").value=String(p.legs); $("sf").value=String(p.sf);
+    syncSel(); beep(620,.1,.05);
+  });
+});
+$("sndBtn").addEventListener("click",function(){
+  snd=!snd; this.setAttribute("aria-pressed", snd?"true":"false");
+  this.textContent=snd?"الصوت: مفتوح":"الصوت: مقفول"; if(snd) beep(440,.1,.05);
+});
+document.querySelectorAll("#presets button")[0].classList.add("on");
+syncSel();
+})();
+</script>
+</body>
+</html>
